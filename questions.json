@@ -1,0 +1,359 @@
+{
+  "heading": "G9_Ratios, Rates, and Best Buys",
+  "topics": [
+    {
+      "heading": "Ratios, Rates, and Best Buys",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "State the missing number to make the ratios equivalent.<br>",
+      "[Write your answer in the box provided]<br>",
+      "3 : 7 = ______ : 42"
+    ],
+    "input": [""],
+    "answer": ["18"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Fill in the missing numbers to complete the chain of equivalent ratios.<br>",
+      "[Write your answers in the boxes provided]<br>",
+      "______ : 28 = 3 : 4 = 15 : ______"
+    ],
+    "input": ["", ""],
+    "answer": ["21", "20"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Simplify the following ratio of whole numbers: 45 : 60.<br>",
+      "  "
+    ],
+    "options": [
+      "15 : 20",
+      "3 : 4",
+      "4 : 5",
+      "9 : 12"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "If a ratio x : y is expressed in its absolute simplest whole-number form, which of the following statements MUST be true?<br>",
+      "  "
+    ],
+    "options": [
+      "Both x and y must be odd numbers.",
+      "Both x and y must be prime numbers.",
+      "The Highest Common Factor (HCF) of x and y is 1.",
+      "The number x must be smaller than the number y."
+    ],
+    "answer": 2
+  },
+{
+    "questionNo": 5,
+    "question": [
+      "Simplify the following ratio containing mixed fractions:<br>",
+      {
+        "fraction": {
+          "whole": "3",
+          "numerator": "1",
+          "denominator": "2"
+        }
+      },
+      " : ",
+      {
+        "fraction": {
+          "whole": "2",
+          "numerator": "1",
+          "denominator": "4"
+        }
+      },
+      "<br>",
+      "  "
+    ],
+    "options": [
+      "14 : 9",
+      "7 : 9",
+      "3 : 2",
+      "6 : 4"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Simplify the following ratio containing decimals: 0.6 : 0.16.<br>",
+      "  "
+    ],
+    "options": [
+      "6 : 16",
+      "15 : 4",
+      "3 : 8",
+      "60 : 16"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Simplify the following ratio containing different units of measurement: 50 minutes : 2 hours.<br>",
+      "  "
+    ],
+    "options": [
+      "25 : 1",
+      "5 : 12",
+      "5 : 2",
+      "1 : 4"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Simplify the following three-part ratio: 12 : 18 : 30.<br>",
+      "  "
+    ],
+    "options": [
+      "2 : 3 : 5",
+      "6 : 9 : 15",
+      "1 : 2 : 3",
+      "12 : 18 : 30 (It cannot be simplified)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A bag contains green and yellow tokens in the ratio m : n. Which expression represents the fraction of the total tokens that are green?<br>",
+      "  "
+    ],
+    "options": [
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "m",
+          "denominator": "n"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "n",
+          "denominator": "m"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "m",
+          "denominator": "m+n"
+        }
+      },
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "n",
+          "denominator": "m+n"
+        }
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A prize pool of $600 is to be divided between Chloe and David in the ratio 3 : 5. Find the value of the larger portion.<br>",
+      "[Write your answer in dollars]<br>",
+      "$ ______"
+    ],
+    "input": [""],
+    "answer": ["375"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Two different squares have side lengths that are in the ratio of 2 : 7. What is the ratio of their areas?<br>",
+      "  "
+    ],
+    "options": [
+      "2 : 7",
+      "4 : 14",
+      "4 : 49",
+      "8 : 343"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The ratio of ducks to cows on a farm is 7 : 3. If there are 24 cows on the farm, what is the total number of animals?<br>",
+      "[Write your answer as a whole number]<br>",
+      "______ animals"
+    ],
+    "input": [""],
+    "answer": ["80"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The interior angles of a triangle are in the ratio 1 : 3 : 5. What is the size of the largest angle?<br>",
+      "[Write your answer as a whole number in degrees]<br>",
+      "______ °"
+    ],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "An inheritance of $24,000 is divided among three siblings in the ratio 1 : 4 : 7. How much more money does the sibling with the largest share receive compared to the sibling with the smallest share?<br>",
+      "[Write your answer in dollars]<br>",
+      "$ ______"
+    ],
+    "input": [""],
+    "answer": ["12000"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A 25-gram piece of custom jewellery is forged from an alloy of Platinum and Silver mixed in the ratio 4 : 1. If pure Platinum costs $70 per gram and pure Silver costs $10 per gram, what is the total cost of the raw metals in this piece of jewellery?<br>",
+      "[Write your answer in dollars in the box provided]<br>",
+      "$ ______"
+    ],
+    "input": [""],
+    "answer": ["1450"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A landscaper mixes cement, sand, and blue metal gravel in the ratio 1 : 3 : 5 to make concrete. If the landscaper uses exactly 120 kg of sand, what is the total mass of the concrete mixture they produce?<br>",
+      "[Write your answer as a whole number in kilograms]<br>",
+      "______ kg"
+    ],
+    "input": [""],
+    "answer": ["360"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Jug A contains 500 mL of cordial mixture, where cordial syrup and water are in the ratio 1 : 4.<br>",
+      "Jug B contains 700 mL of cordial mixture, where cordial syrup and water are in the ratio 3 : 4.<br>",
+      "If both jugs are poured into a large bowl, what is the total volume of pure cordial syrup in the bowl?<br>",
+      "[Write your answer as a whole number in millilitres]<br>",
+      "______ mL"
+    ],
+    "input": [""],
+    "answer": ["400"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "The mass of equal volumes of Copper and Aluminium are in the ratio 11 : 3. If 1 cubic centimetre (cc) of Aluminium has a mass of 2.7 grams, what is the mass of 1 cc of Copper?<br>",
+      "[Write your answer as a decimal in the box provided]<br>",
+      "______ grams"
+    ],
+    "input": [""],
+    "answer": ["9.9"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A boy is currently 5 years old, and his older sister is 14 years old. How old will the boy be when the ratio of his age to his sister's age reaches exactly 2 : 3?<br>",
+      "[Write your answer as a whole number in the box provided]<br>",
+      "______ years old"
+    ],
+    "input": [""],
+    "answer": ["18"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A car travels 348 km in 4 hours. Express this as a unit rate in km/h.<br>",
+      "[Write your answer as a whole number]<br>",
+      "______ km/h"
+    ],
+    "input": [""],
+    "answer": ["87"]
+  },
+   {
+    "questionNo": 21,
+    "question": [
+      "A machine completes 9600 revolutions in ",
+      {
+        "fraction": {
+          "whole": "2",
+          "numerator": "1",
+          "denominator": "2"
+        }
+      },
+      " minutes. Calculate the unit rate in revolutions per minute.<br>",
+      "[Write your answer as a whole number]<br>",
+      "______ revs/min"
+    ],
+    "input": [""],
+    "answer": ["3840"]
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "A hose fills a bucket with 18 Litres of water in 5 minutes. What is the flow rate in millilitres per second (mL/s)?<br>",
+      "[Write your answer as a whole number]<br>",
+      "______ mL/s"
+    ],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "Which is the better value: 3 kg of onions for $4.20, or 4 kg of onions for $5.40?<br>",
+      "[Write your answer by stating the weight of the better value bag]<br>",
+      "The ______ kg bag is the better value."
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "The area of Northville is 600 sq. km and it has a population of approximately 1.5 million people. The area of Southwood is 1,200 sq. km and it has a population of approximately 2.4 million people. By comparing their population densities (people per sq. km), determine which city is more crowded.<br>"
+    ],
+    "options": [
+      "Southwood is more crowded with 2,000 people per sq. km.",
+      "Northville is more crowded with 2,500 people per sq. km.",
+      "Southwood is more crowded with 2,880 people per sq. km.",
+      "Northville is more crowded with 1,200 people per sq. km."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "A standard packet of 8 whiteboard markers costs $7.20. A bulk packet of 20 markers is advertised as \"Saving you 20 cents per marker compared to the standard packet!\". Based on this advertisement, what is the total cost of the 20-marker bulk packet?<br>",
+      "[Write your answer in dollars and cents]<br>",
+      "$ ______"
+    ],
+    "input": [""],
+    "answer": ["14.00"]
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "Juice brand A contains 400 mL and costs $4.80. Juice brand B contains 600 mL and costs $6.60. Assuming they are of equal quality, which is the better buy?<br>",
+      "[Write \"A\" or \"B\" in the box]<br>",
+      "Juice ______ is the better buy."
+    ],
+    "input": [""],
+    "answer": ["B"]
+  }
+
+]
+
+
+    }
+  ]
+}
